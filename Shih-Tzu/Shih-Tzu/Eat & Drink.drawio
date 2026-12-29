@@ -1,0 +1,170 @@
+<mxfile host="app.diagrams.net" modified="2026-12-27T09:16:00.000Z" agent="Gemini" version="24.7.17">
+  <diagram id="eat-and-drink-default" name="Eat And Drink (Default Style)">
+    <mxGraphModel dx="1800" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1300" math="0" shadow="0" darkMode="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ==================== COL 1: eat_and_drink(dog) ==================== -->
+        <mxCell id="ed_s" value="START&#xa;eat_and_drink(dog)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="30" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ed_1" value="Hungry or Thirsty?&#xa;(Random Yes / No)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="80" y="130" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ed_no" value="Print: Not hungry&#xa;or thirsty right now" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="290" y="140" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ed_2" value="Choose: Both,&#xa;Food, or Water?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="80" y="245" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ed_both" value="Call eat_food(dog)&#xa;Call drink_water(dog)&#xa;Print: Finished both!" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="75" y="365" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="ed_food" value="Call eat_food(dog)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="290" y="255" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ed_water" value="Call drink_water(dog)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="290" y="335" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ed_e" value="END" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="475" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== COL 2: eat_food(dog) ==================== -->
+        <mxCell id="ef_s" value="START&#xa;eat_food(dog)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="30" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_1" value="Pick Station: Bedroom&#xa;or Front Room &amp; Check Bowl" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="570" y="130" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_2" value="Food in 1st&#xa;Bowl?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="610" y="220" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_3" value="Trot to Other Room&#xa;Food in 2nd Bowl?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="805" y="217" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_4" value="Woof at Daddy&#xa;to Fill Food Bowl" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="330" width="170" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_5" value="Chomp Food in Station" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="590" y="360" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_6" value="Bowl Ran Out&#xa;Mid-Chomp?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="610" y="440" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_7" value="Daddy Tops Up&#xa;Food Bowl" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="810" y="455" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_8" value="Finished Eating&#xa;(done_food == Yes)?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="600" y="545" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_9" value="Print: Finished food!" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="595" y="655" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ef_e" value="END" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="735" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== COL 3: drink_water(dog) ==================== -->
+        <mxCell id="dw_s" value="START&#xa;drink_water(dog)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="30" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_1" value="Pick Station: Bedroom&#xa;or Front Room &amp; Check Bowl" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="130" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_2" value="Water in 1st&#xa;Bowl?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="220" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_3" value="Trot to Other Room&#xa;Water in 2nd Bowl?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1335" y="217" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_4" value="Nudge Bowl for Daddy&#xa;to Refill Water" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="330" width="170" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_5" value="Slurp Water in Station" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="360" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_6" value="Bowl Ran Dry&#xa;Mid-Slurp?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="440" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_7" value="Daddy Refills&#xa;Water Bowl" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="455" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_8" value="Finished Drinking&#xa;(done_water == Yes)?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="545" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_9" value="Print: Finished water!" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1125" y="655" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dw_e" value="END" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="735" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== ARROWS ==================== -->
+        <mxCell id="ed_e1" edge="1" parent="1" source="ed_s" target="ed_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e2" value="No" edge="1" parent="1" source="ed_1" target="ed_no"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e3" value="Yes" edge="1" parent="1" source="ed_1" target="ed_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e4" value="Both" edge="1" parent="1" source="ed_2" target="ed_both"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e5" value="Food" edge="1" parent="1" source="ed_2" target="ed_food"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e6" value="Water" edge="1" parent="1" source="ed_2" target="ed_water"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e7" edge="1" parent="1" source="ed_both" target="ed_e"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e8" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ed_food" target="ed_e"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e9" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ed_water" target="ed_e"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ed_e10" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ed_no" target="ed_e">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="170" />
+              <mxPoint x="480" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="ef_e1" edge="1" parent="1" source="ef_s" target="ef_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e2" edge="1" parent="1" source="ef_1" target="ef_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e3" value="Yes" edge="1" parent="1" source="ef_2" target="ef_5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e4" value="No" edge="1" parent="1" source="ef_2" target="ef_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e5" value="Yes" edge="1" parent="1" source="ef_3" target="ef_5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e6" value="No" edge="1" parent="1" source="ef_3" target="ef_4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e7" edge="1" parent="1" source="ef_4" target="ef_5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e8" edge="1" parent="1" source="ef_5" target="ef_6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e9" value="Yes" edge="1" parent="1" source="ef_6" target="ef_7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e10" value="No" edge="1" parent="1" source="ef_6" target="ef_8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e11" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ef_7" target="ef_8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e12" value="No (Loop)" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ef_8" target="ef_5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="585" />
+              <mxPoint x="540" y="385" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ef_e13" value="Yes" edge="1" parent="1" source="ef_8" target="ef_9"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ef_e14" edge="1" parent="1" source="ef_9" target="ef_e"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="dw_e1" edge="1" parent="1" source="dw_s" target="dw_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e2" edge="1" parent="1" source="dw_1" target="dw_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e3" value="Yes" edge="1" parent="1" source="dw_2" target="dw_5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e4" value="No" edge="1" parent="1" source="dw_2" target="dw_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e5" value="Yes" edge="1" parent="1" source="dw_3" target="dw_5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e6" value="No" edge="1" parent="1" source="dw_3" target="dw_4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e7" edge="1" parent="1" source="dw_4" target="dw_5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e8" edge="1" parent="1" source="dw_5" target="dw_6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e9" value="Yes" edge="1" parent="1" source="dw_6" target="dw_7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e10" value="No" edge="1" parent="1" source="dw_6" target="dw_8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e11" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="dw_7" target="dw_8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e12" value="No (Loop)" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="dw_8" target="dw_5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="585" />
+              <mxPoint x="1070" y="385" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dw_e13" value="Yes" edge="1" parent="1" source="dw_8" target="dw_9"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="dw_e14" edge="1" parent="1" source="dw_9" target="dw_e"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+
